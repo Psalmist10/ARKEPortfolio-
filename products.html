@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products - Agrifarmconnect</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Agrifarmconnect</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Contact</a></li>
+                <li><a href="profile.html">Profile</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="products-container">
+            <h2>Our Products</h2>
+            <div class="product-controls">
+                <input type="text" id="search-bar" placeholder="Search for products...">
+                <select id="location-filter">
+                    <option value="">All Locations</option>
+                </select>
+                <select id="category-filter">
+                    <option value="">All Categories</option>
+                </select>
+                <button class="btn" id="add-product-btn">Add Product</button>
+            </div>
+            <div id="product-list" class="product-list">
+                <!-- Products will be dynamically loaded here -->
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Agrifarmconnect. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
